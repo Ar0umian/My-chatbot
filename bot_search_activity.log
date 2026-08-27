@@ -1,0 +1,6 @@
+2026-05-27 02:04:09,487 - INFO - [Search Bot] Incoming query: 'تفاح'
+2026-05-27 02:04:09,489 - INFO - [Catalog Match] Found and displayed products for query: 'تفاح'
+2026-05-27 02:05:03,914 - INFO - [Search Bot] Incoming query: 'أبي الدعم الفني'
+2026-05-27 02:05:03,916 - INFO - [Support Tree Match] Processed support flow for: 'أبي الدعم الفني'
+2026-08-28 02:18:18,086 - INFO - [Search Bot] Incoming query: 'تفاح'
+2026-08-28 02:18:18,087 - INFO - [Catalog Match] Found and displayed products for query: 'تفاح'
